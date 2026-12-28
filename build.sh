@@ -14,7 +14,7 @@ dotnet build src/EmberLight.csproj -c Release --no-restore -warnaserror \
   -t:KilnPack -p:KilnPackageOutputPath="$PWD/.local/dist"
 "$tools/kiln-$version-linux-x86_64" lint src/bin/Release/net10.0
 
-name=korwerk-emberlight-0.2.0-alpha.9
+name=korwerk-emberlight-0.2.0-alpha.10
 file=.local/dist/$name
 test "$(unzip -Z1 "$file.zip")" = "$name.kiln"
 unzip -p "$file.zip" "$name.kiln" | cmp - "$file.kiln"
