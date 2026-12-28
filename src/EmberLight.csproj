@@ -2,11 +2,15 @@
   <PropertyGroup>
     <KilnModId>korwerk-emberlight</KilnModId>
     <KilnModName>EmberLight</KilnModName>
-    <Version>0.2.0-alpha.9</Version>
+    <Version>0.2.0-alpha.10</Version>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <KilnApiVersion>0.2.80</KilnApiVersion>
     <Authors>Korwerk</Authors>
-    <Description>Baue die Werkstattlaterne an der Werkbank. Beim Schmied wird daraus die Grubenlaterne. Der Alchemist veredelt die Grubenlaterne zur Kristalllaterne.</Description>
+    <Description>Mit der Laterne im Rucksackfach hast du beim Erzabbau Licht und behältst die Spitzhacke in der Hand. Die Werkstattlaterne leuchtet 4 m weit, die Grubenlaterne 7 m und die Kristalllaterne 10 m. Server und alle Spieler brauchen EmberLight.</Description>
+    <PackageProjectUrl>https://github.com/Korwerk-Mods/enshrouded-emberlight</PackageProjectUrl>
+    <KilnUpdatesRepository>Korwerk-Mods/enshrouded-emberlight</KilnUpdatesRepository>
+    <KilnUpdatesChannel>prerelease</KilnUpdatesChannel>
+    <KilnUpdatesAsset>korwerk-emberlight-{version}.zip</KilnUpdatesAsset>
     <KilnSide>both</KilnSide>
     <KilnClients>mod</KilnClients>
     <KilnServices>Items;Players;Abilities;Blocks;Vfx;Ui;Map;Network;Gameplay;Hooks</KilnServices>
