@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Kiln.Api": {
+        "type": "Direct",
+        "requested": "[0.2.0-dev.33.37, )",
+        "resolved": "0.2.0-dev.33.37",
+        "contentHash": "muGhbdDXPV/ILM6HOQe/2yjm27FqqXcC4jio+5odq9GFYrXWig0fIevcr6R5K3bpWXN6q4hpNuXkQ1Gv3Uy6mg=="
+      }
+    }
+  }
+}

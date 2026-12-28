@@ -1,0 +1,21 @@
+<Project Sdk="Kiln.Sdk/0.2.0-dev.33.37">
+  <PropertyGroup>
+    <KilnModId>korwerk-emberlight</KilnModId>
+    <KilnModName>EmberLight</KilnModName>
+    <Version>0.2.0-alpha.9</Version>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <KilnApiVersion>0.2.80</KilnApiVersion>
+    <Authors>Korwerk</Authors>
+    <Description>Baue die Werkstattlaterne an der Werkbank. Beim Schmied wird daraus die Grubenlaterne. Der Alchemist veredelt die Grubenlaterne zur Kristalllaterne.</Description>
+    <KilnSide>both</KilnSide>
+    <KilnClients>mod</KilnClients>
+    <KilnServices>Items;Players;Abilities;Blocks;Vfx;Ui;Map;Network;Gameplay;Hooks</KilnServices>
+    <KilnBake>false</KilnBake>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="EmberLight.Tests" />
+    <None Include="../.local/workshop-lantern.png;../.local/mine-lantern.png;../.local/crystal-lantern.png"
+          Link="icons/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "items": {
+    "workshop-lantern": {
+      "name": "Workshop Lantern",
+      "description": "Lights a 4 m radius. The Blacksmith can upgrade it to a Mining Lantern.\n\nFrom the EmberLight mod.",
+      "level": 5,
+      "rarity": "common",
+      "tweak": { "category": "Tools" },
+      "texts": {
+        "en": { "caption": "Tool", "acquisitionHint": "Workbench" },
+        "de": {
+          "name": "Werkstattlaterne",
+          "caption": "Werkzeug",
+          "acquisitionHint": "Werkbank",
+          "description": "Leuchtet im Umkreis von 4 m. Der Schmied verbessert sie zur Grubenlaterne.\n\nAus der Mod EmberLight."
+        }
+      },
+      "visual": {
+        "like": "Prop_Decoration_Comfort_T4_IlluminationFloor",
+        "icon": "icons/workshop-lantern.png"
+      },
+      "stack": 1,
+      "recipe": {
+        "station": "0x4da88f73",
+        "menuGroup": "0x4da88f73/8c91ca52-be38-468c-ae74-bc6a5ffab28e",
+        "makes": 1,
+        "needs": { "Material_T1_Metal_Scraps": 2, "Material_T1_Resin": 2 }
+      }
+    },
+    "mine-lantern": {
+      "name": "Mining Lantern",
+      "description": "Lights a 7 m radius. The Alchemist can upgrade it to a Crystal Lantern.\n\nFrom the EmberLight mod.",
+      "level": 15,
+      "rarity": "rare",
+      "tweak": { "category": "Tools" },
+      "texts": {
+        "en": { "caption": "Tool", "acquisitionHint": "Blacksmith" },
+        "de": {
+          "name": "Grubenlaterne",
+          "caption": "Werkzeug",
+          "acquisitionHint": "Schmied",
+          "description": "Leuchtet im Umkreis von 7 m. Der Alchemist verbessert sie zur Kristalllaterne.\n\nAus der Mod EmberLight."
+        }
+      },
+      "visual": {
+        "like": "Props_Decoration_WinterSeason01_Illumination_Lantern_Small_Floor",
+        "icon": "icons/mine-lantern.png"
+      },
+      "stack": 1,
+      "recipe": {
+        "station": "0x41bf48ce",
+        "menuGroup": "0x41bf48ce/65e6c94a-31c7-4c1f-ba8d-feb85bb87d42",
+        "makes": 1,
+        "needs": { "workshop-lantern": 1, "Material_T3_Bronze_Bar": 2, "Material_T4_Glass": 1 }
+      }
+    },
+    "crystal-lantern": {
+      "name": "Crystal Lantern",
+      "description": "Lights a 10 m radius. Final tier.\n\nFrom the EmberLight mod.",
+      "level": 25,
+      "rarity": "epic",
+      "tweak": { "category": "Tools" },
+      "texts": {
+        "en": { "caption": "Tool", "acquisitionHint": "Alchemist" },
+        "de": {
+          "name": "Kristalllaterne",
+          "caption": "Werkzeug",
+          "acquisitionHint": "Alchemist",
+          "description": "Leuchtet im Umkreis von 10 m. Höchste Stufe.\n\nAus der Mod EmberLight."
+        }
+      },
+      "visual": {
+        "like": "Prop_Decoration_Comfort_T5_Illumination_Snow_Lantern_Pyramid",
+        "icon": "icons/crystal-lantern.png"
+      },
+      "stack": 1,
+      "recipe": {
+        "station": "0xc86873f9",
+        "menuGroup": "0xc86873f9/dc3627f7-773c-416c-a8c4-6e27a75eb1e1",
+        "makes": 1,
+        "needs": { "mine-lantern": 1, "Material_T2_Amber": 1, "Material_T2_Glow_Dust": 2 }
+      }
+    }
+  },
+  "vfx": {
+    "warm-light": {
+      "light": {
+        "color": "#ffda9d",
+        "radius": 4,
+        "brightness": 2.5,
+        "lifetime": 0,
+        "fog": 0.15
+      }
+    },
+    "mine-light": {
+      "light": {
+        "color": "#ffda9d",
+        "radius": 7,
+        "brightness": 2.5,
+        "lifetime": 0,
+        "fog": 0.15
+      }
+    },
+    "crystal-light": {
+      "light": {
+        "color": "#ffda9d",
+        "radius": 10,
+        "brightness": 2.5,
+        "lifetime": 0,
+        "fog": 0.15
+      }
+    }
+  },
+  "statuses": {
+    "lantern-light": {
+      "name": "Laternenlicht",
+      "description": "Die ausgerüstete Laterne beleuchtet den Weg.",
+      "kind": "buff",
+      "seconds": 15,
+      "vfx": {
+        "name": "warm-light",
+        "slot": "chest",
+        "offset": [0.28, -0.36, 0.12]
+      }
+    },
+    "mine-lantern-light": {
+      "name": "Mining Lantern",
+      "texts": { "de": { "name": "Grubenlaterne" } },
+      "kind": "buff",
+      "seconds": 15,
+      "vfx": {
+        "name": "mine-light",
+        "slot": "chest",
+        "offset": [0.28, -0.36, 0.12]
+      }
+    },
+    "crystal-lantern-light": {
+      "name": "Crystal Lantern",
+      "texts": { "de": { "name": "Kristalllaterne" } },
+      "kind": "buff",
+      "seconds": 15,
+      "vfx": {
+        "name": "crystal-light",
+        "slot": "chest",
+        "offset": [0.28, -0.36, 0.12]
+      }
+    }
+  }
+}

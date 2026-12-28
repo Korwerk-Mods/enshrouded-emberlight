@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "knowledge": {
+    "workshop-lantern": { "id": "0x9ad7389e", "track": "pickup", "scope": "player" },
+    "mine-lantern": { "id": "0x41ffdeb0", "track": "pickup", "scope": "player" },
+    "crystal-lantern": { "id": "0x00aa0b27", "track": "pickup", "scope": "player" }
+  }
+}
